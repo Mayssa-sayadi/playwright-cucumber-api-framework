@@ -1,6 +1,6 @@
-import { BaseService } from '../core/baseService';
-import { Endpoints } from '../config/endpoints';
-import { Logger } from '../utils/logger';
+import { BaseService } from '../../core/baseService';
+import { Endpoints } from '../../config/endpoints';
+import { Logger } from '../../utils/logger';
 
 export class PostsService extends BaseService {
   getAllPosts() {
